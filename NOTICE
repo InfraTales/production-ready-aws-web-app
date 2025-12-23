@@ -1,0 +1,140 @@
+===============================================================================
+                         INFRATALES NOTICE FILE
+===============================================================================
+
+InfraTales: Production-Ready AWS Web Application Infrastructure
+Copyright (c) 2024-2025 Rahul Ladumor / InfraTales
+All Rights Reserved.
+
+===============================================================================
+                         OWNERSHIP & AUTHENTICATION
+===============================================================================
+
+This project is the intellectual property of:
+
+    Name:           Rahul Ladumor
+    Organization:   InfraTales
+    Email:          rahul.ladumor@infratales.com
+    Website:        https://infratales.com
+    GitHub:         https://github.com/InfraTales
+    Original Date:  2024
+
+DIGITAL SIGNATURE: INFRATALES-SIG-production-ready-aws-web-app-2024
+
+This signature can be verified through:
+- Official InfraTales GitHub organization
+- GPG signed commits from: rahul.ladumor@infratales.com
+- Website verification at: https://infratales.com/verify
+
+===============================================================================
+                         TRADEMARK NOTICE
+===============================================================================
+
+"InfraTales" and the InfraTales logo are trademarks of Rahul Ladumor.
+
+These marks may not be used:
+- Without explicit written permission
+- In ways that suggest endorsement or affiliation
+- In derivative project names
+- In commercial advertising without license
+
+For trademark licensing inquiries: legal@infratales.com
+
+===============================================================================
+                         COPYRIGHT NOTICE
+===============================================================================
+
+All source code, documentation, diagrams, and associated materials in this
+repository are protected by copyright law.
+
+Protected elements include but are not limited to:
+- Infrastructure as Code (IaC) implementations
+- Architecture designs and patterns
+- Documentation and tutorials
+- Diagrams and visual materials
+- Test suites and configurations
+- Build and deployment scripts
+
+Year of first publication: 2024
+
+===============================================================================
+                         ATTRIBUTION REQUIREMENTS
+===============================================================================
+
+When using this project, you MUST:
+
+1. Maintain this NOTICE file in any distribution
+2. Retain all copyright headers in source files
+3. Provide attribution to InfraTales and Rahul Ladumor
+4. Link to the original repository
+5. Not remove or alter any branding elements
+
+Attribution format:
+
+    "Originally created by Rahul Ladumor / InfraTales
+     https://github.com/InfraTales/production-ready-aws-web-app
+     https://infratales.com"
+
+===============================================================================
+                         THIRD-PARTY COMPONENTS
+===============================================================================
+
+This project uses the following third-party components:
+
+AWS CDK (aws-cdk-lib)
+- License: Apache License 2.0
+- Copyright: Amazon.com, Inc. or its affiliates
+- https://github.com/aws/aws-cdk
+
+Python
+- License: Python Software Foundation License
+- Copyright: Python Software Foundation
+- https://www.python.org/
+
+===============================================================================
+                         DISCLAIMER
+===============================================================================
+
+AWS, Amazon Web Services, and all AWS service names are trademarks of
+Amazon.com, Inc. or its affiliates.
+
+This project is not endorsed by or affiliated with Amazon Web Services.
+
+The infrastructure patterns demonstrated are educational examples. Users are
+responsible for:
+- Validating suitability for their use cases
+- Implementing appropriate security measures
+- Managing costs and resource usage
+- Compliance with applicable regulations
+
+===============================================================================
+                         CONTACT INFORMATION
+===============================================================================
+
+General Inquiries:     hello@infratales.com
+Technical Support:     support@infratales.com
+Legal/Licensing:       legal@infratales.com
+Security Issues:       security@infratales.com
+
+GitHub:                https://github.com/InfraTales
+Website:               https://infratales.com
+LinkedIn:              https://linkedin.com/in/rahulladumor
+
+===============================================================================
+                         ENFORCEMENT
+===============================================================================
+
+InfraTales actively monitors for:
+- Unauthorized use of trademarks
+- Removal of attribution
+- License violations
+- Copyright infringement
+
+We will pursue all available legal remedies against infringers, including:
+- DMCA takedown requests
+- Cease and desist notices
+- Legal proceedings
+
+To report violations: legal@infratales.com
+
+===============================================================================

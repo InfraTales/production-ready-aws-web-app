@@ -1,0 +1,15 @@
+# AWS CDK Core
+aws-cdk-lib>=2.100.0
+constructs>=10.0.0
+
+# AWS CDK specific modules (included in aws-cdk-lib but listed for clarity)
+# aws-cdk.aws-ec2
+# aws-cdk.aws-rds
+# aws-cdk.aws-s3
+# aws-cdk.aws-elasticloadbalancingv2
+# aws-cdk.aws-autoscaling
+# aws-cdk.aws-cloudwatch
+# aws-cdk.aws-sns
+# aws-cdk.aws-iam
+# aws-cdk.aws-apprunner
+# aws-cdk.aws-vpclattice
